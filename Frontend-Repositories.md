@@ -1,4 +1,3 @@
-# Frontend repositories
 Here are our frontend repositories:
 
 https://github.com/vladimir-riabenko/messenger-angular — Angular
