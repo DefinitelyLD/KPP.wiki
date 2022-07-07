@@ -6,6 +6,8 @@ https://github.com/DefinitelyLD/KPP_FRONTEND — Swift
 
 https://github.com/StephanNazarkin/PyQtChatClientApp — Python(PyQt)
 
+https://github.com/StephanNazarkin/MessengerFrontend.NET — .NET MVC
+
 
 
 
